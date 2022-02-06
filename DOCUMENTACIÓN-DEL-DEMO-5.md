@@ -10,4 +10,4 @@ _samuel sexo_
 * mango
 1. sexo
 1. sudor
-1. dani
+1. [dani](https://tiohentai.com/ver/boku-no-piko-1)
